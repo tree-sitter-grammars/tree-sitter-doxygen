@@ -25,8 +25,7 @@
       }
     ],
     "links": {
-      "repository": "https://github.com/tree-sitter-grammars/tree-sitter-doxygen",
-      "funding": ""
+      "repository": "https://github.com/tree-sitter-grammars/tree-sitter-doxygen"
     }
   },
   "bindings": {

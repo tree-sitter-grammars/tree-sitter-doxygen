@@ -19,7 +19,6 @@ requires-python = ">=3.10"
 version = "1.1.0"
 
 [project.urls]
-Funding  = ""
 Homepage = "https://github.com/tree-sitter-grammars/tree-sitter-doxygen"
 
 [project.optional-dependencies]

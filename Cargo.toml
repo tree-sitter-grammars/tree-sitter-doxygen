@@ -1,17 +1,17 @@
 [package]
-authors      = [ "Amaan Qureshi <amaanq12@gmail.com>" ]
+authors = [ "Amaan Qureshi <amaanq12@gmail.com>" ]
 autoexamples = false
-categories   = [ "parser-implementations", "parsing", "text-editors" ]
-description  = "Doxygen grammar for tree-sitter"
-edition      = "2024"
-keywords     = [ "incremental", "parsing", "tree-sitter", "doxygen" ]
-license      = "MIT"
-name         = "tree-sitter-doxygen"
-readme       = "README.md"
-repository   = "https://github.com/tree-sitter-grammars/tree-sitter-doxygen"
-version      = "1.1.0"
+categories = [ "parser-implementations", "parsing", "text-editors" ]
+description = "Doxygen grammar for tree-sitter"
+edition = "2024"
+keywords = [ "incremental", "parsing", "tree-sitter", "doxygen" ]
+license = "MIT"
+name = "tree-sitter-doxygen"
+readme = "README.md"
+repository = "https://github.com/tree-sitter-grammars/tree-sitter-doxygen"
+version = "1.1.0"
 
-build   = "bindings/rust/build.rs"
+build = "bindings/rust/build.rs"
 include = [ "bindings/rust/*", "grammar.js", "queries/*", "src/*", "tree-sitter.json", "/LICENSE" ]
 
 [lib]
@@ -24,4 +24,4 @@ tree-sitter-language = "0.1"
 cc = "1.2"
 
 [dev-dependencies]
-tree-sitter = "0.26.0"
+tree-sitter = "0.27.3"
